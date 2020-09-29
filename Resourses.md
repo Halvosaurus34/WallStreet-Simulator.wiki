@@ -15,4 +15,8 @@ APIs we can use (apiKey only):
 * Fortnite
 
 Guides:
-https://danbeyer.github.io/steamapi/index.html
+*https://danbeyer.github.io/steamapi/index.html
+*https://develop.battle.net/documentation/guides/getting-started
+*https://discord.com/developers/docs/intro
+*https://api.slack.com/web#basics
+*https://developer.twitter.com/en/docs/getting-started
