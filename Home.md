@@ -6,14 +6,3 @@ Welcome to the Project-1 wiki!
 4. Good programming standards: - meaningful variable/function names - proper/consistent indentation - NOT use alert/confirms/prompts for general engagement, rather use modals
 5. Deployed and working from GitHub page
 We encourage you to pre-record your walkthrough of the project demo presentation for our class so it’s polished. (ex. camtasia, or a chrome screen recorder)
-
-APIs we can use (apiKey only): 
-
-* The Guardian
-* New York Times
-* Battle.Net
-* IGDB.com
-* PUBG
-* Riot Games
-* Guild Wars
-* Fortnite
