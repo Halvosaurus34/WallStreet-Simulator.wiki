@@ -13,3 +13,6 @@ APIs we can use (apiKey only):
 * Riot Games
 * Guild Wars
 * Fortnite
+
+Guides:
+https://danbeyer.github.io/steamapi/index.html
